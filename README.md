@@ -6,6 +6,8 @@
 <!-- Typing animation -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=149DDD&center=true&vCenter=true&multiline=false&width=720&lines=Building+full-stack+platforms+used+by+15%2C000%2B+people;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+C%23+%2F+.NET;Custom+ERP+and+business+systems+for+real+clients;Debugging+from+the+browser+down+to+the+database)](https://kevin-codes.vercel.app/?ref=github)
 
+🔨 **Currently building:** CueRank, a player rating and rankings app for Kenyan pool tournaments
+
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-%23149DDD?style=for-the-badge&logo=vercel&logoColor=white)](https://kevin-codes.vercel.app/?ref=github)
@@ -30,6 +32,43 @@ superpower: Walking into an unfamiliar codebase and finding the real root cause
 ```
 
 I build software end to end, from the interface people click on to the APIs, data models and integrations behind it. At **CCI Global** I build HR, recruitment and training platforms, including a mobile app used by **15,000+ employees**. On the side I design and deliver **custom ERP systems** for businesses in Tanzania. I care about clean data, honest testing and systems that keep working after launch.
+
+---
+
+## 🖼️ Featured Work
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://kevin-codes.vercel.app/?ref=github#portfolio"><img src="https://kevin-codes.vercel.app/project-cci-connect.webp" width="100%" alt="CCI Connect"/></a>
+<br/><b>CCI Connect</b><br/><sub>React Native · 15,000+ daily users</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://kevin-codes.vercel.app/?ref=github#portfolio"><img src="https://kevin-codes.vercel.app/project-khanji-erp.webp" width="100%" alt="Truck & Trailer ERP"/></a>
+<br/><b>Truck & Trailer ERP</b><br/><sub>Next.js · TypeScript · PostgreSQL</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://kevin-codes.vercel.app/?ref=github#portfolio"><img src="https://kevin-codes.vercel.app/project-peopleos.webp" width="100%" alt="PeopleOS"/></a>
+<br/><b>PeopleOS</b><br/><sub>Next.js · FastAPI · RBAC</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://kevin-codes.vercel.app/?ref=github#portfolio"><img src="https://kevin-codes.vercel.app/project-atr.webp" width="100%" alt="ATR Recruitment Portal"/></a>
+<br/><b>ATR Recruitment Portal</b><br/><sub>ASP.NET Core · SQL Server · Graph API</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://kevin-codes.vercel.app/?ref=github#portfolio"><img src="https://kevin-codes.vercel.app/project-cuerank.webp" width="100%" alt="CueRank"/></a>
+<br/><b>CueRank</b><br/><sub>Player ratings for pool tournaments</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://kevin-codes.vercel.app/?ref=github#portfolio"><img src="https://kevin-codes.vercel.app/project-eye-queue.webp" width="100%" alt="Hospital Queue System"/></a>
+<br/><b>Hospital Queue System</b><br/><sub>Registration & ticketing</sub>
+</td>
+</tr>
+</table>
+
+<div align="center"><sub>More screenshots and live demos on <a href="https://kevin-codes.vercel.app/?ref=github">kevin-codes.vercel.app</a></sub></div>
 
 ---
 
@@ -213,6 +252,18 @@ Personal portfolio with a private analytics dashboard: session tracking, tagged 
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering%20for%20Generative%20AI-2023-%238E75B2?style=for-the-badge)
 ![Java](https://img.shields.io/badge/Java%20Algorithms%20%26%20Data%20Structures-%23ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kyym/Kyym/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kyym/Kyym/output/github-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Kyym/Kyym/output/github-snake.svg"/>
+</picture>
 </div>
 
 ---
