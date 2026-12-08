@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Animated header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Kevin%20Mwaura&fontSize=78&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full-Stack%20Software%20Engineer%20%C2%B7%20Systems%20%26%20ERP%20%C2%B7%20AI%20Integration&descAlignY=55&descSize=18" width="100%"/>
+<!-- Header -->
+<img src="banner.svg" width="100%" alt="Kevin Mwaura, Full-Stack Software Engineer"/>
 
 <!-- Typing animation -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=149DDD&center=true&vCenter=true&multiline=false&width=720&lines=Building+full-stack+platforms+used+by+15%2C000%2B+people;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+C%23+%2F+.NET;Custom+ERP+and+business+systems+for+real+clients;Debugging+from+the+browser+down+to+the+database)](https://kevin-codes.vercel.app/?ref=github)
@@ -212,17 +212,6 @@ Personal portfolio with a private analytics dashboard: session tracking, tagged 
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-Generative%20AI%20%26%20LLMs-%234285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering%20for%20Generative%20AI-2023-%238E75B2?style=for-the-badge)
 ![Java](https://img.shields.io/badge/Java%20Algorithms%20%26%20Data%20Structures-%23ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-</div>
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Kyym&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kyym&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
